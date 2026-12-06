@@ -18,10 +18,13 @@ Today, I combine these foundations with modern technologies and AI-assisted deve
 | --- | --- |
 | Frontend | HTML5, CSS3, JavaScript, React, Next.js |
 | Backend | Python, Django |
-| Databases | PostgreSQL, SQLite, Supabase |
+| Databases & Backend Services | Supabase, PostgreSQL and SQLite (AI-assisted experience with PostgreSQL and SQLite) |
 | Styling | Responsive Design, Styled Components, Tailwind CSS |
+| Web Scraping & Crawling | Scrapy, Scrapy Splash, XPath, CSS Selectors |
+| Browser Automation & Scripting | Selenium, Python, Lua |
 | Development Tools | Git, GitHub, VS Code |
 | AI & Automation | AI Integration, AI-Assisted Development, Python Automation |
+
 
 ## Featured Projects
 
