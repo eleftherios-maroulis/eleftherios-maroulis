@@ -43,7 +43,7 @@ A Python-based system for sports odds collection, data normalization and mathema
 
 [Source Code](https://github.com/eleftherios-maroulis/sports-arbitrage-system)
 
-### E-Commerce Web Scraping System
+### E-Commerce Web Scraping System – Amazon & eBay
 
 A multithreaded Python web scraping system originally developed in 2020 for Amazon and eBay, without relying on the Scrapy framework.
 
