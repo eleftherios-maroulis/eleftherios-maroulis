@@ -20,8 +20,9 @@ Today, I combine these foundations with modern technologies and AI-assisted deve
 | Backend | Python, Django |
 | Databases & Backend Services | Supabase, PostgreSQL and SQLite (AI-assisted experience with PostgreSQL and SQLite) |
 | Styling | Responsive Design, Styled Components, Tailwind CSS |
-| Web Scraping & Crawling | Scrapy, Scrapy Splash, XPath, CSS Selectors |
+| Web Scraping & Crawling | Scrapy, Scrapy Splash, Requests, lxml, XPath, CSS Selectors, HTML Parsing |
 | Browser Automation & Scripting | Selenium, Python, Lua |
+| Concurrent Programming | Python Multithreading |
 | Development Tools | Git, GitHub, VS Code |
 | AI & Automation | AI Integration, AI-Assisted Development, Python Automation |
 
@@ -38,9 +39,19 @@ A bilingual full-stack web application featuring dynamic galleries, authenticati
 ### Sports Arbitrage System
 A Python-based system for sports odds collection, data normalization and mathematical arbitrage analysis.
 
-**Technologies:** Python, Data Processing, Algorithms
+**Technologies:** Python, Scrapy, Selenium, XPath, Data Processing, Algorithms
 
 [Source Code](https://github.com/eleftherios-maroulis/sports-arbitrage-system)
+
+### E-Commerce Web Scraping System
+
+A multithreaded Python web scraping system originally developed in 2020 for Amazon and eBay, without relying on the Scrapy framework.
+
+**Technologies:** Python, Requests, lxml, XPath, HTML Parsing, Multithreading
+
+Originally handcrafted without AI-assisted coding tools and restored in 2026 with AI assistance. Includes an offline demo and automated tests.
+
+[Source Code](https://github.com/eleftherios-maroulis/ecommerce-web-scraping)
 
 ### Spot Your Doctor
 A handcrafted responsive healthcare landing page designed to introduce a digital medical appointment platform.
