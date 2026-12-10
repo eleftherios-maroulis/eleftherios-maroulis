@@ -24,6 +24,7 @@ Today, I combine these foundations with modern technologies and AI-assisted deve
 | Browser Automation & Scripting | Selenium, Python, Lua |
 | Concurrent Programming | Python Multithreading |
 | Development Tools | Git, GitHub, VS Code |
+| Operating Systems | Windows, Linux |
 | AI & Automation | AI Integration, AI-Assisted Development, Python Automation |
 
 
