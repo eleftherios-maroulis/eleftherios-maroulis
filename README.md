@@ -25,6 +25,7 @@ Today, I combine these foundations with modern technologies and AI-assisted deve
 | Concurrent Programming | Python Multithreading |
 | Development Tools | Git, GitHub, VS Code |
 | Operating Systems | Windows, Linux |
+| Hardware | PC/Laptop Maintenance, Hardware Upgrades, Troubleshooting |
 | AI & Automation | AI Integration, AI-Assisted Development, Python Automation |
 
 
