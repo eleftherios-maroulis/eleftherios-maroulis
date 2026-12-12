@@ -39,6 +39,8 @@
 
 **Τεχνολογίες** · React 19, JavaScript, Supabase, PostgreSQL, TanStack Query, styled-components, Playwright
 
+**Μελλοντική επέκταση:** Διασυνδεδεμένος δημόσιος ιστότοπος για αναζήτηση επαγγελματιών υγείας, προβολή προφίλ γιατρών και ηλεκτρονική υποβολή αιτημάτων για ραντεβού.
+
 **Κατάσταση** · Σε ενεργή ανάπτυξη
 
 [Παρουσίαση έργου](https://github.com/eleftherios-maroulis/DoctorsSpot-Showcase)
