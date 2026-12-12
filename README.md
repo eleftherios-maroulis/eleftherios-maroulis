@@ -39,7 +39,7 @@ An independently developed, bilingual full-stack healthcare management applicati
 
 **Technologies:** React 19, JavaScript, Supabase, PostgreSQL, TanStack Query, styled-components, Playwright
 
-**Planned expansion:** An integrated public-facing website for healthcare professional discovery, practitioner profiles and online appointment requests.
+**Planned expansion:** Personalized professional websites for doctors, each with its own domain, integrated with DoctorsSpot for online appointment requests.
 
 **Status:** Active development
 
