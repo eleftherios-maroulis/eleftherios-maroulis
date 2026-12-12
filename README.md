@@ -1,3 +1,5 @@
+**English | [Ελληνικά](README.el.md)**
+
 # Hi, I'm Eleftherios Maroulis
 
 ### Software Developer | Full-Stack Development | AI Integration
