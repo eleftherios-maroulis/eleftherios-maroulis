@@ -39,6 +39,8 @@ An independently developed, bilingual full-stack healthcare management applicati
 
 **Technologies:** React 19, JavaScript, Supabase, PostgreSQL, TanStack Query, styled-components, Playwright
 
+**Planned expansion:** An integrated public-facing website for healthcare professional discovery, practitioner profiles and online appointment requests.
+
 **Status:** Active development
 
 [Project Showcase](https://github.com/eleftherios-maroulis/DoctorsSpot-Showcase)
