@@ -23,7 +23,7 @@ Today, I combine these foundations with modern technologies and AI-assisted deve
 | Databases & Backend Services | Supabase, PostgreSQL and SQLite (AI-assisted experience with PostgreSQL and SQLite) |
 | Styling | Responsive Design, Styled Components, Tailwind CSS |
 | Web Scraping & Crawling | Scrapy, Scrapy Splash, Requests, lxml, XPath, CSS Selectors, HTML Parsing |
-| Browser Automation & Scripting | Selenium, Python, Lua |
+| Browser Automation & Scripting | Selenium, Playwright, Python, Lua |
 | Concurrent Programming | Python Multithreading |
 | Development Tools | Git, GitHub, VS Code |
 | Operating Systems | Windows, Linux |
@@ -32,6 +32,16 @@ Today, I combine these foundations with modern technologies and AI-assisted deve
 
 
 ## Featured Projects
+
+### DoctorsSpot
+
+An independently developed, bilingual full-stack healthcare management application for doctors and clinical teams, featuring patient records, appointment scheduling, medical visit documentation, team permissions, email and SMS notifications, and responsive interfaces.
+
+**Technologies:** React 19, JavaScript, Supabase, PostgreSQL, TanStack Query, styled-components, Playwright
+
+**Status:** Active development
+
+[Project Showcase](https://github.com/eleftherios-maroulis/DoctorsSpot-Showcase)
 
 ### DioniWines
 A bilingual full-stack web application featuring dynamic galleries, authentication, order management, feedback and Django Admin.
@@ -47,6 +57,13 @@ A Python-based system for sports odds collection, data normalization and mathema
 
 [Source Code](https://github.com/eleftherios-maroulis/sports-arbitrage-system)
 
+### Spot Your Doctor
+A handcrafted responsive healthcare landing page designed to introduce a digital medical appointment platform.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Source Code](https://github.com/eleftherios-maroulis/spot-your-doctor) | [Live Demo](https://eleftherios-maroulis.github.io/spot-your-doctor/)
+
 ### E-Commerce Web Scraping System – Amazon & eBay
 
 A multithreaded Python web scraping system originally developed in 2020 for Amazon and eBay, without relying on the Scrapy framework.
@@ -56,13 +73,6 @@ A multithreaded Python web scraping system originally developed in 2020 for Amaz
 Originally handcrafted without AI-assisted coding tools and restored in 2026 with AI assistance. Includes an offline demo and automated tests.
 
 [Source Code](https://github.com/eleftherios-maroulis/ecommerce-web-scraping)
-
-### Spot Your Doctor
-A handcrafted responsive healthcare landing page designed to introduce a digital medical appointment platform.
-
-**Technologies:** HTML, CSS, JavaScript
-
-[Source Code](https://github.com/eleftherios-maroulis/spot-your-doctor) | [Live Demo](https://eleftherios-maroulis.github.io/spot-your-doctor/)
 
 ## My Development Approach
 

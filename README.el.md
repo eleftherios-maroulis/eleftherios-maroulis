@@ -23,7 +23,7 @@
 | Βάσεις δεδομένων και υπηρεσίες backend | Supabase, PostgreSQL και SQLite (εμπειρία με PostgreSQL και SQLite με τη βοήθεια τεχνητής νοημοσύνης) |
 | Σχεδιασμός και μορφοποίηση | Responsive Design, Styled Components, Tailwind CSS |
 | Web Scraping και Crawling | Scrapy, Scrapy Splash, Requests, lxml, XPath, CSS Selectors, HTML Parsing |
-| Αυτοματοποίηση προγράμματος περιήγησης και scripting | Selenium, Python, Lua |
+| Αυτοματοποίηση προγράμματος περιήγησης και scripting | Selenium, Playwright, Python, Lua |
 | Ταυτόχρονος προγραμματισμός | Python Multithreading |
 | Εργαλεία ανάπτυξης | Git, GitHub, VS Code |
 | Λειτουργικά συστήματα | Windows, Linux |
@@ -32,6 +32,16 @@
 
 
 ## Επιλεγμένα έργα
+
+### DoctorsSpot
+
+Δίγλωσση full-stack εφαρμογή διαχείρισης ιατρείου που αναπτύσσω ανεξάρτητα για γιατρούς και τις ομάδες τους. Περιλαμβάνει φακέλους ασθενών, προγραμματισμό ραντεβού, τεκμηρίωση ιατρικών επισκέψεων, διαχείριση δικαιωμάτων πρόσβασης για τα μέλη της ομάδας, ειδοποιήσεις μέσω email και SMS και διεπαφές που προσαρμόζονται στο μέγεθος της οθόνης.
+
+**Τεχνολογίες** · React 19, JavaScript, Supabase, PostgreSQL, TanStack Query, styled-components, Playwright
+
+**Κατάσταση** · Σε ενεργή ανάπτυξη
+
+[Παρουσίαση έργου](https://github.com/eleftherios-maroulis/DoctorsSpot-Showcase)
 
 ### DioniWines
 Δίγλωσση full-stack διαδικτυακή εφαρμογή με δυναμικές συλλογές εικόνων, έλεγχο ταυτότητας χρηστών, διαχείριση παραγγελιών, υποβολή σχολίων και Django Admin.
@@ -47,6 +57,13 @@
 
 [Πηγαίος κώδικας](https://github.com/eleftherios-maroulis/sports-arbitrage-system)
 
+### Spot Your Doctor
+Σχεδίασα και υλοποίησα από την αρχή μια responsive σελίδα παρουσίασης για μια ψηφιακή πλατφόρμα ιατρικών ραντεβού.
+
+**Τεχνολογίες** · HTML, CSS, JavaScript
+
+[Πηγαίος κώδικας](https://github.com/eleftherios-maroulis/spot-your-doctor) | [Διαδικτυακή επίδειξη](https://eleftherios-maroulis.github.io/spot-your-doctor/)
+
 ### E-Commerce Web Scraping System – Amazon & eBay
 
 Σύστημα web scraping σε Python με πολλαπλά νήματα εκτέλεσης, το οποίο ανέπτυξα αρχικά το 2020 για το Amazon και το eBay χωρίς να χρησιμοποιήσω το framework Scrapy.
@@ -56,13 +73,6 @@
 Έγραψα ο ίδιος τον αρχικό κώδικα χωρίς εργαλεία προγραμματισμού με τεχνητή νοημοσύνη. Το 2026 αποκατέστησα το έργο με τη βοήθεια AI. Περιλαμβάνει επίδειξη εκτός σύνδεσης και αυτοματοποιημένες δοκιμές.
 
 [Πηγαίος κώδικας](https://github.com/eleftherios-maroulis/ecommerce-web-scraping)
-
-### Spot Your Doctor
-Σχεδίασα και υλοποίησα από την αρχή μια responsive σελίδα παρουσίασης για μια ψηφιακή πλατφόρμα ιατρικών ραντεβού.
-
-**Τεχνολογίες** · HTML, CSS, JavaScript
-
-[Πηγαίος κώδικας](https://github.com/eleftherios-maroulis/spot-your-doctor) | [Διαδικτυακή επίδειξη](https://eleftherios-maroulis.github.io/spot-your-doctor/)
 
 ## Πώς προσεγγίζω την ανάπτυξη λογισμικού
 
